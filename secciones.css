@@ -126,7 +126,19 @@
 
 /* ---------- quiénes somos ---------- */
 .quien-grid { display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr); align-items: start; }
-@media (min-width: 900px) { .quien-grid { grid-template-columns: 380px minmax(0, 1fr); gap: 64px; } }
+.quien-col { display: grid; gap: 22px; justify-items: center; max-width: 420px; width: 100%; justify-self: center; }
+.btn.linkedin { background: #0A66C2; color: #fff; }
+.btn.linkedin svg { width: 22px; height: 22px; }
+.ceo.ceo-humor { max-width: 340px; transform: rotate(2deg); }
+.ceo.ceo-humor img { box-shadow: 10px 10px 0 var(--pop); }
+@media (min-width: 900px) {
+  .quien-grid { grid-template-columns: 340px minmax(0, 1fr); grid-template-areas: "col txt" "humor txt"; gap: 40px 56px; }
+  .quien-col { grid-area: col; } .quien-txt { grid-area: txt; } .ceo.ceo-humor { grid-area: humor; max-width: 300px; }
+}
+@media (min-width: 1100px) {
+  .quien-grid { grid-template-columns: 300px minmax(0, 1fr) 250px; grid-template-areas: "col txt humor"; gap: 44px; }
+  .ceo.ceo-humor { max-width: none; margin-top: 70px; }
+}
 .ceo { margin: 0; position: relative; max-width: 420px; width: 100%; justify-self: center; }
 .ceo img {
   display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 12%;

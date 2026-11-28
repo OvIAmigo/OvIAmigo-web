@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>OvIAmigo | IA sin humo y con humor para tu negocio</title>
+<title>OvIAmigo | IA sin humo para tu negocio</title>
 <meta name="description" content="Consultora de IA, automatización y desarrollo digital para pymes: páginas web, WhatsApp atendido por IA, contenido para redes y capacitación. En Paraguay y en cualquier país, a bajo costo y sin promesas mágicas.">
-<meta name="theme-color" content="#FFD60A">
+<meta name="theme-color" content="#0B1020">
 <link rel="canonical" href="https://oviamigo.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://oviamigo.com/">
-<meta property="og:title" content="OvIAmigo | IA sin humo y con humor">
+<meta property="og:title" content="OvIAmigo | IA sin humo">
 <meta property="og:description" content="Páginas web, edición de videos y WhatsApp atendido por IA, a bajo costo para negocios que recién empiezan.">
 <meta property="og:image" content="https://oviamigo.com/compartir.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,6 +19,10 @@
 <link rel="apple-touch-icon" href="icono-180.png">
 <link rel="stylesheet" href="estilos.css">
 <link rel="stylesheet" href="secciones.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap">
+<link rel="stylesheet" href="futurista.css">
 </head>
 <body>
 
@@ -51,14 +55,14 @@
   <!-- el robot de la marca -->
   <symbol id="robot" viewBox="0 0 200 240">
     <g stroke="#13161B" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M100 42V20" stroke-width="6" fill="none"/><circle cx="100" cy="15" r="10" fill="#FFD60A" stroke-width="5"/>
+      <path d="M100 42V20" stroke-width="6" fill="none"/><circle cx="100" cy="15" r="10" fill="#C026D3" stroke-width="5"/>
       <rect x="20" y="76" width="22" height="46" rx="10" fill="#4DA3FF" stroke-width="6"/><rect x="158" y="76" width="22" height="46" rx="10" fill="#4DA3FF" stroke-width="6"/>
       <path d="M64 178Q40 182 38 204" stroke-width="18" fill="none"/><path d="M138 174Q164 162 166 134" stroke-width="18" fill="none"/>
       <path d="M64 178Q40 182 38 204" stroke="#4DA3FF" stroke-width="9" fill="none"/><path d="M138 174Q164 162 166 134" stroke="#4DA3FF" stroke-width="9" fill="none"/>
       <circle cx="38" cy="208" r="9" fill="#fff" stroke-width="5"/><circle cx="166" cy="128" r="9" fill="#fff" stroke-width="5"/>
       <rect x="72" y="208" width="24" height="22" rx="8" fill="#13161B" stroke-width="4"/><rect x="104" y="208" width="24" height="22" rx="8" fill="#13161B" stroke-width="4"/>
       <rect x="62" y="154" width="76" height="60" rx="20" fill="#4DA3FF" stroke-width="6"/>
-      <rect x="82" y="168" width="36" height="30" rx="7" fill="#FFD60A" stroke-width="4"/>
+      <rect x="82" y="168" width="36" height="30" rx="7" fill="#C026D3" stroke-width="4"/>
       <rect x="34" y="42" width="132" height="112" rx="36" fill="#fff" stroke-width="6"/>
       <rect x="50" y="60" width="100" height="76" rx="26" fill="#13161B" stroke="none"/>
       <path d="M88 114Q100 126 112 114" stroke="#3FCF8E" stroke-width="5" fill="none"/>
@@ -74,6 +78,7 @@
   <a class="logo" href="./" aria-label="OvIAmigo, inicio"><svg class="robot" aria-hidden="true"><use href="#robot"/></svg><span class="logo-txt">Ov<b>IA</b>migo</span></a>
   <nav class="menu" aria-label="Secciones">
     <a href="#servicios">Servicios</a>
+    <a href="herramientas.html">Herramientas</a>
     <a href="#rubro">Tu rubro</a>
     <a href="#metodo">Método</a>
     <a href="#quienes">Quiénes somos</a>
@@ -93,13 +98,14 @@
       <i class="orbita"></i><i class="orbita o2"></i>
       <span class="foto" role="img" aria-label="Ovi, el creador de OvIAmigo"></span>
       <button class="pegatina p1" type="button" data-peg="humo" aria-haspopup="dialog">🚭 Sin humo</button>
-      <button class="pegatina p2" type="button" data-peg="humor" aria-haspopup="dialog">😄 Con humor</button>
+      <button class="pegatina p2" type="button" data-peg="py" aria-haspopup="dialog">🇵🇾 Hecho en Paraguay</button>
       <button class="pegatina p3" type="button" data-peg="pymes" aria-haspopup="dialog">💼 Para pymes</button>
-      <button class="pegatina p4" type="button" data-peg="video" aria-haspopup="dialog">🗓️ Un video por día</button>
+      <button class="pegatina p4" type="button" data-peg="video" aria-haspopup="dialog">▶ Videos cada semana</button>
     </div>
     <div class="hero-txt">
+      <p class="eti-hero">Consultoría de IA para pymes</p>
       <h1 class="titular">
-        <span>IA sin humo</span> <span>y con humor</span>
+        <span>IA sin humo</span> <span>para tu negocio</span>
         <i class="nube n1"></i><i class="nube n2"></i><i class="nube n3"></i><i class="nube n4"></i><i class="nube n5"></i>
       </h1>
       <p class="consola" aria-hidden="true"><b>▸ Puedo</b><span id="tipeo">armar tu página web</span><i class="cursor"></i></p>
@@ -133,7 +139,7 @@
 <!-- ============ SERVICIOS ============ -->
 <section class="sec sec-oscura" id="servicios" aria-labelledby="t-serv">
   <div class="ancho">
-    <h2 class="sec-t" id="t-serv">Todo lo que hago, en un solo lugar</h2>
+    <h2 class="sec-t" id="t-serv" data-eti="Servicios">Todo lo que hago, en un solo lugar</h2>
     <p class="sec-p">Estar en internet ya no es suficiente. Responder al instante y automatizar con inteligencia es lo que marca la diferencia. Tocá cualquier servicio para ver cómo se hace.</p>
     <div class="svc-grid"><article class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-globe"/></svg></span><h3>Web y presencia</h3><p class="lema">Que te encuentren y te escriban.</p><ul><li><a href="servicios.html#web">Página web para tu negocio</a></li><li><a href="servicios.html#enlaces">Página de enlaces para tu bio</a></li><li><a href="servicios.html#turnos">Turnos y reservas online</a></li><li><a href="servicios.html#formularios">Calculadoras y formularios</a></li></ul><a class="svc-mas" href="servicios.html#web">Ver el detalle</a></article><article class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-video"/></svg></span><h3>Contenido para redes</h3><p class="lema">Que publicar no te lleve la vida.</p><ul><li><a href="servicios.html#videos">Recorte y edición de videos</a></li><li><a href="servicios.html#miniaturas">Miniaturas y portadas</a></li><li><a href="servicios.html#banners">Banners y fotos de perfil</a></li><li><a href="servicios.html#guiones">Guiones y textos para tus videos</a></li><li><a href="servicios.html#plan">Plan de contenido del mes</a></li></ul><a class="svc-mas" href="servicios.html#videos">Ver el detalle</a></article><article class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><h3>WhatsApp con IA</h3><p class="lema">Que no se te pierda ninguna consulta.</p><ul><li><a href="servicios.html#wabusiness">WhatsApp Business bien configurado</a></li><li><a href="servicios.html#asistente">Asistente con IA para WhatsApp</a></li><li><a href="servicios.html#avisos">Avisos automáticos de pedidos y turnos</a></li><li><a href="servicios.html#planilla">Planilla de clientes con calendario</a></li></ul><a class="svc-mas" href="servicios.html#asistente">Ver el detalle</a></article><article class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-spark"/></svg></span><h3>IA para el día a día</h3><p class="lema">Lo que antes te llevaba horas, en minutos.</p><ul><li><a href="servicios.html#textos">Textos y catálogos con IA</a></li><li><a href="servicios.html#imagenes">Fotos de producto e imágenes con IA</a></li><li><a href="servicios.html#voz">Voz, subtítulos y videos con IA</a></li><li><a href="servicios.html#documentos">Presentaciones e informes con IA</a></li></ul><a class="svc-mas" href="servicios.html#textos">Ver el detalle</a></article><article class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-base"/></svg></span><h3>Base profesional</h3><p class="lema">Lo que hace que tu negocio se vea serio.</p><ul><li><a href="servicios.html#dominio">Dominio y correo profesional</a></li><li><a href="servicios.html#reportes">Planillas y reportes automáticos</a></li><li><a href="servicios.html#plantillas">Plantillas y sistemas listos</a></li></ul><a class="svc-mas" href="servicios.html#dominio">Ver el detalle</a></article><article class="svc"><span class="ico"><svg aria-hidden="true"><use href="#i-cap"/></svg></span><h3>Aprender a usarla</h3><p class="lema">Que lo puedas manejar vos solo.</p><ul><li><a href="servicios.html#capacitacion">Capacitación en IA</a></li><li><span class="item-plano">Clase práctica para vos o tu equipo</span></li><li><span class="item-plano">Con ejemplos de tu rubro</span></li><li><span class="item-plano">Salís usándola, sin depender de nadie</span></li></ul><a class="svc-mas" href="servicios.html#capacitacion">Ver el detalle</a></article></div>
     <div class="svc-cta">
@@ -151,19 +157,36 @@
 <section class="mas sec-rubro" id="mas">
   <div class="ancho mas-grid">
     <div class="mas-rubro" id="rubro">
-      <h2 class="titulo">¿Qué hace la IA en un negocio como el tuyo?</h2>
+      <h2 class="titulo" data-eti="Tu rubro">¿Qué hace la IA en un negocio como el tuyo?</h2>
       <p class="intro">Elegí tu rubro y mirá tres ideas concretas para empezar.</p>
       <div class="rubros" id="rubros" role="tablist" aria-label="Rubros"></div>
       <div class="ideas" id="ideas" aria-live="polite"></div>
-      <a class="sig" href="#metodo" aria-label="Ir a la siguiente sección: Cómo trabajamos" title="Siguiente: Cómo trabajamos"><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+      <a class="sig" href="#herramientas" aria-label="Ir a la siguiente sección: Herramientas gratis" title="Siguiente: Herramientas gratis"><svg aria-hidden="true"><use href="#i-down"/></svg></a>
     </div>
+  </div>
+</section>
+
+<!-- ============ HERRAMIENTAS GRATIS ============ -->
+<section class="sec sec-negra" id="herramientas" aria-labelledby="t-herr">
+  <div class="ancho">
+    <h2 class="sec-t" id="t-herr" data-eti="Herramientas gratis">Probá la IA en tu negocio, sin pagar nada</h2>
+    <p class="sec-p">Tres herramientas simples, sin registro. No guardan tus datos.</p>
+    <div class="svc-grid">
+      <a class="svc herr" href="herramientas.html#test"><span class="herr-n">01</span><h3>¿Qué automatizo primero?</h3>
+        <p>8 preguntas y te digo por dónde conviene empezar en tu negocio.</p><span class="svc-mas">Hacer el test</span></a>
+      <a class="svc herr" href="herramientas.html#calculadora"><span class="herr-n">02</span><h3>¿Cuánto te cuesta responder tarde?</h3>
+        <p>Calculá las ventas que se te escapan por no contestar a tiempo.</p><span class="svc-mas">Hacer la cuenta</span></a>
+      <a class="svc herr" href="herramientas.html#respuestas"><span class="herr-n">03</span><h3>Respuestas listas para WhatsApp</h3>
+        <p>Mensajes para copiar según tu rubro: bienvenida, precios, turnos y más.</p><span class="svc-mas">Ver respuestas</span></a>
+    </div>
+    <a class="sig" href="#metodo" aria-label="Ir a la siguiente sección: Cómo trabajamos" title="Siguiente: Cómo trabajamos"><svg aria-hidden="true"><use href="#i-down"/></svg></a>
   </div>
 </section>
 
 <!-- ============ MÉTODO ============ -->
 <section class="sec sec-negra" id="metodo" aria-labelledby="t-met">
   <div class="ancho">
-    <h2 class="sec-t" id="t-met">Cómo trabajamos</h2>
+    <h2 class="sec-t" id="t-met" data-eti="Método">Cómo trabajamos</h2>
     <p class="sec-p">Sin vueltas ni letra chica. Primero entiendo tu negocio y recién después hablamos de qué hacer y cuánto cuesta.</p>
     <ol class="pasos4">
       <li><span class="num">1</span><h3>Escucho</h3><p>Me contás cómo es tu negocio, qué te quita tiempo y qué querés lograr.</p></li>
@@ -196,7 +219,7 @@
         <a class="btn grande linkedin" href="https://www.linkedin.com/in/ovidio-raul-armoa-alen-a0997597" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg> Mi perfil en LinkedIn</a>
       </div>
       <div class="quien-txt">
-        <h2 class="sec-t" id="t-quien">La inteligencia artificial por sí sola no hace crecer un negocio.</h2>
+        <h2 class="sec-t" id="t-quien" data-eti="Quiénes somos">La inteligencia artificial por sí sola no hace crecer un negocio.</h2>
         <p class="quien-sub">Implementarla con estrategia y propósito, sí.</p>
         <p>OvIAmigo es una consultora de automatización, desarrollo digital e inteligencia artificial creada para ayudar a pequeñas y medianas empresas (pymes) a agilizar su atención, optimizar procesos internos y convertir más consultas en ventas reales.</p>
         <p>Combinamos desarrollo web, asistentes inteligentes en WhatsApp, flujos automatizados e inteligencia artificial para transformar las tareas operativas y repetitivas en sistemas eficientes, ágiles y medibles.</p>
@@ -206,7 +229,7 @@
       </div>
       <figure class="ceo ceo-humor">
         <img src="ovi.jpg" width="816" height="1092" loading="lazy" alt="Ovi de traje y corbata roja, sonriendo con cara de sorpresa sobre fondo amarillo">
-        <figcaption><strong>Sin humo</strong><span>y con humor</span></figcaption>
+        <figcaption><strong>Sin humo</strong><span>Tu negocio en buenas manos</span></figcaption>
       </figure>
     </div>
     <div class="mvo">
@@ -230,7 +253,7 @@
 <section class="contacto" id="contacto" aria-labelledby="t-cont">
   <div class="ancho contacto-grid">
     <div class="contacto-txt">
-      <h2 class="sec-t" id="t-cont">Hablemos de tu negocio</h2>
+      <h2 class="sec-t" id="t-cont" data-eti="Contacto">Hablemos de tu negocio</h2>
       <p>Contame qué te quita tiempo y te digo, sin vueltas, si la IA te sirve o no. Atiendo negocios de Paraguay 🇵🇾 y de cualquier país 🌎.</p>
       <ul class="garantias">
         <li>Diagnóstico gratis</li>
@@ -258,7 +281,7 @@
 <footer class="pie">
   <div class="ancho pie-grid">
     <span class="logo"><svg class="robot" aria-hidden="true"><use href="#robot"/></svg><span class="logo-txt">Ov<b>IA</b>migo</span></span>
-    <p>IA sin humo y con humor. Hecho en Paraguay 🇵🇾 para negocios de cualquier país 🌎</p>
+    <p>IA sin humo. Hecho en Paraguay 🇵🇾 para negocios de cualquier país 🌎</p>
     <div class="redes-fila claro" data-redes="iconos"></div>
   </div>
 </footer>

@@ -1,5 +1,7 @@
 # OvIAmigo · sitio web
 
+> Diseño desde el relanzamiento del 1-dic-2026: "neón sobrio" (fondo #0B1020, magenta #C026D3, azul #2F5BFF, cian #22C3E6), letras Montserrat y etiquetas Orbitron. Lema: IA sin humo.
+
 Son **archivos sueltos, sin carpetas** (los iconos `favicon.svg` e `icono-*.png` también van). Tienen que estar todos juntos en el mismo lugar.
 
 | Archivo | Para qué sirve |
@@ -9,6 +11,8 @@ Son **archivos sueltos, sin carpetas** (los iconos `favicon.svg` e `icono-*.png`
 | `flota.js` | El WhatsApp directo en pantalla y el menú que marca en qué sección estás. |
 | `ceo.jpg` | La foto de la sección Quiénes somos. |
 | `servicios.html` | **La página aparte con tus 21 servicios**, uno por uno, que se despliegan. |
+| `herramientas.html` + `herramientas.js` + `herramientas.css` | **Herramientas gratis para pymes:** test "¿Qué automatizo primero?", calculadora "¿Cuánto te cuesta responder tarde?" y respuestas listas para WhatsApp. Cada una termina en tu WhatsApp con un texto que dice de qué herramienta viene. |
+| `futurista.css` | **El diseño nuevo (neón sobrio, magenta + azul).** Va después de los otros estilos y cambia colores y letras. Si lo sacás de los `<link>`, vuelve el diseño amarillo anterior. |
 | `estilos.css` | El diseño. Adentro van las letras de la marca y tu avatar. |
 | `app.js` | Las ideas por rubro, el formulario y el funcionamiento del chat. |
 | `preguntas.js` | **El banco del chat:** más de 13.000 preguntas con sus respuestas. |

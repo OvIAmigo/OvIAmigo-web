@@ -55,12 +55,12 @@
   /* ================= ROBOT CON VIDA ================= */
   // el mismo robot del logo, pero mueve los ojos hacia donde está el puntero, parpadea y saluda
   var ROBOT = '<svg class="rv" viewBox="0 0 200 240"><g stroke="#13161B" stroke-linecap="round" stroke-linejoin="round">' +
-    '<path d="M100 42V20" stroke-width="6" fill="none"/><circle class="rv-antena" cx="100" cy="15" r="10" fill="#FFD60A" stroke-width="5"/>' +
+    '<path d="M100 42V20" stroke-width="6" fill="none"/><circle class="rv-antena" cx="100" cy="15" r="10" fill="#C026D3" stroke-width="5"/>' +
     '<rect x="20" y="76" width="22" height="46" rx="10" fill="#4DA3FF" stroke-width="6"/><rect x="158" y="76" width="22" height="46" rx="10" fill="#4DA3FF" stroke-width="6"/>' +
     '<path d="M64 178Q40 182 38 204" stroke-width="18" fill="none"/><path d="M64 178Q40 182 38 204" stroke="#4DA3FF" stroke-width="9" fill="none"/><circle cx="38" cy="208" r="9" fill="#fff" stroke-width="5"/>' +
     '<g class="rv-brazo"><path d="M138 174Q164 162 166 134" stroke-width="18" fill="none"/><path d="M138 174Q164 162 166 134" stroke="#4DA3FF" stroke-width="9" fill="none"/><circle cx="166" cy="128" r="9" fill="#fff" stroke-width="5"/></g>' +
     '<rect x="72" y="208" width="24" height="22" rx="8" fill="#13161B" stroke-width="4"/><rect x="104" y="208" width="24" height="22" rx="8" fill="#13161B" stroke-width="4"/>' +
-    '<rect x="62" y="154" width="76" height="60" rx="20" fill="#4DA3FF" stroke-width="6"/><rect x="82" y="168" width="36" height="30" rx="7" fill="#FFD60A" stroke-width="4"/>' +
+    '<rect x="62" y="154" width="76" height="60" rx="20" fill="#4DA3FF" stroke-width="6"/><rect x="82" y="168" width="36" height="30" rx="7" fill="#C026D3" stroke-width="4"/>' +
     '<rect x="34" y="42" width="132" height="112" rx="36" fill="#fff" stroke-width="6"/><rect x="50" y="60" width="100" height="76" rx="26" fill="#13161B" stroke="none"/>' +
     '<path d="M88 114Q100 126 112 114" stroke="#3FCF8E" stroke-width="5" fill="none"/></g>' +
     '<g class="rv-ojos"><ellipse class="rv-ojo" cx="80" cy="92" rx="9" ry="14" fill="#3FCF8E"/><ellipse class="rv-ojo" cx="120" cy="92" rx="9" ry="14" fill="#3FCF8E"/></g>' +
@@ -92,7 +92,7 @@
   /* ================= EFECTOS: HUMO Y PAPELITOS ================= */
   function efecto(caja, tipo, cantidad) {
     if (reduce || !caja) return;
-    var colores = ["#FF4D8D", "#4DA3FF", "#3FCF8E", "#FFD60A", "#13161B"];
+    var colores = ["#C026D3", "#2F5BFF", "#22C3E6", "#FFFFFF", "#8B5CF6"];
     for (var i = 0; i < cantidad; i++) {
       var p = crear("i", "fx " + tipo), ang = Math.random() * 6.283, lejos = 70 + Math.random() * 110;
       if (tipo === "humo-p") {
@@ -426,17 +426,6 @@
     ["pointerenter", "touchstart"].forEach(function (ev) { a.addEventListener(ev, cargarBanco, { passive: true, once: true }); });
   });
   /* ================= LOS 4 STICKERS DEL AVATAR: botones que abren acciones ================= */
-  var CHISTES = [
-    "Le dije a la IA: “hacé que mi negocio venda solo”. Me respondió: “primero contame qué vendés”. Ahí entendí que la IA no hace magia: pregunta.",
-    "Mi asistente de WhatsApp contestó “Buen día” a las 3 de la mañana. El único empleado que nunca pide aumento.",
-    "Prompt: “hacé una página web”. La IA: “¿de qué?”. Yo: “de lo mío”. La IA: “eso no alcanza, campeón”.",
-    "Hay dos tipos de negocios: los que responden el WhatsApp rápido y los que dicen “ya te contesto” tres días después.",
-    "La IA no te va a quitar el trabajo. Alguien que sepa usarla, quizás. Por eso estás acá.",
-    "Pedirle a la IA que invente datos es como pedirle al GPS que invente calles: llegás, pero no sabés adónde.",
-    "Mi regla: si una promesa de IA suena demasiado linda, probablemente sea humo con buen diseño.",
-    "Lo único que se automatiza con “ganá plata con IA sin hacer nada” es el desengaño."
-  ];
-  var chisteN = Math.floor(Math.random() * CHISTES.length);
   var popBox = $("pop-cuerpo");
   function popBoton(txt, fn, clase) { var b = crear("button", "btn" + (clase ? " " + clase : ""), txt); b.type = "button"; b.addEventListener("click", fn); return b; }
   function popEnlace(txt, href, clase, nueva) { var a = crear("a", "btn" + (clase ? " " + clase : ""), txt); a.href = href; if (nueva) { a.target = "_blank"; a.rel = "noopener"; } return a; }
@@ -452,14 +441,14 @@
       acc.appendChild(popBoton("🤖 Preguntale al robot: ¿me sirve la IA?", function () { vPop.close(); preguntarAlRobot("¿Me sirve la IA para mi negocio?"); }, "rosa"));
       acc.appendChild(popEnlace("Ver todos mis servicios", "servicios.html", "fantasma"));
     },
-    humor: function (c, acc) {
-      c.appendChild(crear("h2", "pop-t", "😄 Con humor"));
-      c.appendChild(crear("p", "pop-p", "Aprender IA no tiene por qué ser aburrido. Uno por vez:"));
-      var ch = crear("blockquote", "pop-chiste"); c.appendChild(ch);
-      function poner() { ch.textContent = CHISTES[chisteN % CHISTES.length]; ch.classList.remove("pop-chiste-nuevo"); void ch.offsetWidth; ch.classList.add("pop-chiste-nuevo"); }
-      poner();
-      acc.appendChild(popBoton("🎲 Otro chiste", function () { chisteN++; poner(); efecto(popBox, "fiesta", 14); }, "rosa"));
-      if (OVI.redes && OVI.redes.instagram && OVI.redes.instagram.url) acc.appendChild(popEnlace("▶ Ver mis videos", OVI.redes.instagram.url, "fantasma", true));
+    py: function (c, acc) {
+      c.appendChild(crear("h2", "pop-t", "🇵🇾 Hecho en Paraguay"));
+      c.appendChild(crear("p", "pop-p", "Trabajo desde Paraguay con negocios de acá y de cualquier país. Te atiendo yo, en tu idioma y por WhatsApp."));
+      var ul = crear("ul", "pop-lista");
+      ["Precios pensados para pymes que recién empiezan.", "Diagnóstico gratis antes de cualquier presupuesto.", "Te explico todo claro, sin términos raros."].forEach(function (t) { ul.appendChild(crear("li", "", t)); });
+      c.appendChild(ul);
+      acc.appendChild(popBoton("Pedí tu diagnóstico gratis", function () { abrirForm(); }, "rosa"));
+      acc.appendChild(popEnlace("Ver todos mis servicios", "servicios.html", "fantasma"));
     },
     pymes: function (c, acc) {
       c.appendChild(crear("h2", "pop-t", "💼 Para pymes"));
@@ -472,8 +461,8 @@
       acc.appendChild(popBoton("✍️ Quiero algo para mi negocio", function () { abrirForm(); }, "rosa"));
     },
     video: function (c, acc) {
-      c.appendChild(crear("h2", "pop-t", "🗓️ Un video por día"));
-      c.appendChild(crear("p", "pop-p", "Trucos, pruebas y metidas de pata con IA, en menos de un minuto. Todos los días, para que aprendas sin darte cuenta."));
+      c.appendChild(crear("h2", "pop-t", "▶ Videos cada semana"));
+      c.appendChild(crear("p", "pop-p", "Trucos de IA para pymes, en menos de un minuto. Lunes, miércoles y viernes en TikTok, Instagram y YouTube."));
       [["youtube", "YouTube"], ["tiktok", "TikTok"], ["instagram", "Instagram"]].forEach(function (r) {
         if (OVI.redes && OVI.redes[r[0]] && OVI.redes[r[0]].url) acc.appendChild(popEnlace(r[1], OVI.redes[r[0]].url, "fantasma", true));
       });
@@ -592,16 +581,16 @@
       ctx.lineWidth = 1.2;
       for (i = 0; i < nodos.length; i++) for (j = i + 1; j < nodos.length; j++) {
         a = nodos[i]; b = nodos[j]; dx = a.x - b.x; dy = a.y - b.y; d = Math.sqrt(dx * dx + dy * dy);
-        if (d < LEJOS) { ctx.strokeStyle = "rgba(19,22,27," + ((1 - d / LEJOS) * .24).toFixed(3) + ")"; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+        if (d < LEJOS) { ctx.strokeStyle = "rgba(34,195,230," + ((1 - d / LEJOS) * .22).toFixed(3) + ")"; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
       }
       if (puntero) {
         ctx.lineWidth = 1.6;
         for (i = 0; i < nodos.length; i++) {
           a = nodos[i]; dx = a.x - puntero.x; dy = a.y - puntero.y; d = Math.sqrt(dx * dx + dy * dy);
-          if (d < 190) { ctx.strokeStyle = "rgba(255,77,141," + ((1 - d / 190) * .8).toFixed(3) + ")"; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(puntero.x, puntero.y); ctx.stroke(); }
+          if (d < 190) { ctx.strokeStyle = "rgba(192,38,211," + ((1 - d / 190) * .8).toFixed(3) + ")"; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(puntero.x, puntero.y); ctx.stroke(); }
         }
       }
-      ctx.fillStyle = "rgba(19,22,27,.42)";
+      ctx.fillStyle = "rgba(167,170,200,.5)";
       for (i = 0; i < nodos.length; i++) { a = nodos[i]; ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, 6.283); ctx.fill(); }
       if (visible && !reduce && !document.hidden) requestAnimationFrame(cuadro); else corriendo = false;
     }

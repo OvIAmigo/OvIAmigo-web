@@ -1,5 +1,11 @@
 # OvIAmigo · sitio web
 
+> **Web en pausa desde el 3-dic-2026.** Por pedido de Ovi, oviamigo.com muestra solo una página "Próximamente" (`index.html`, con `noindex` para que Google no la muestre) y los enlaces viejos caen en `404.html`, que es la misma página. Desde ahí se llega a las redes y al WhatsApp.
+>
+> **El sitio completo no se perdió.** Está guardado tal cual en la historia de esta repo, en el commit `12905f5` ("Web: diseño neón sobrio…"), y en el zip de respaldo del proyecto (`web/sitio-completo-respaldo-3dic.zip`). Para volver a publicarlo: revertir el PR que puso la pausa (botón **Revert** en GitHub) o pedírselo a Claude. Al guardarse en `main`, Cloudflare lo publica solo.
+>
+> Lo que sigue describe el sitio completo, tal como queda al restaurarlo.
+
 > Diseño desde el relanzamiento del 1-dic-2026: "neón sobrio" (fondo #0B1020, magenta #C026D3, azul #2F5BFF, cian #22C3E6), letras Montserrat y etiquetas Orbitron. Lema: IA sin humo.
 
 Son **archivos sueltos, sin carpetas** (los iconos `favicon.svg` e `icono-*.png` también van). Tienen que estar todos juntos en el mismo lugar.
